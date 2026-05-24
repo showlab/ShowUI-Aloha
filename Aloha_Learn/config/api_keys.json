@@ -1,4 +1,7 @@
 {
     "OPENAI_API_KEY": "",
-    "CLAUDE_API_KEY": ""
+    "CLAUDE_API_KEY": "",
+    "ANTHROPIC_BASE_URL": "https://api.kimi.com/coding/",
+    "ANTHROPIC_AUTH_TOKEN": "",
+    "ANTHROPIC_MODEL": "kimi-k2.6"
 }
