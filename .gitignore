@@ -1,0 +1,7 @@
+__pycache__/
+logs/
+Aloha_Act/trace_data
+inputs
+.env
+.cache
+.DS_Store
